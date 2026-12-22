@@ -1,0 +1,26 @@
+
+# Visual Studio files
+.vs/
+bin/
+obj/
+Debug/
+Release/
+
+# User-specific files
+*.user
+*.suo
+
+# Build files
+[Bb]in/
+[Oo]bj/
+
+# Logs
+*.log
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
