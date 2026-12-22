@@ -1,8 +1,14 @@
 {
   "version": 2,
+<<<<<<< HEAD
   "dgSpecHash": "7hnpW/VaWLE=",
   "success": true,
   "projectFilePath": "C:\\Users\\student\\source\\repos\\BattleArena\\BattleArena\\BattleArena.csproj",
+=======
+  "dgSpecHash": "2HpxmExJVds=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\student\\source\\repos\\ConsoleApp5\\ConsoleApp5\\ConsoleApp5.csproj",
+>>>>>>> b9d2159d7e7a1d93a30d2cee70cd35e19f84e1ea
   "expectedPackageFiles": [],
   "logs": []
 }

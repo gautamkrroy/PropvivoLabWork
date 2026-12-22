@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BattleArena")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7c26bb62cc0b2406484e3fba8254121912da4345")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dabdba4f3a683c67bc13c52b2fbcd5a348ed565a")]
 [assembly: System.Reflection.AssemblyProductAttribute("BattleArena")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BattleArena")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

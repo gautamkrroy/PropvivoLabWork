@@ -14,11 +14,19 @@
   "project": {
     "version": "1.0.0",
     "restore": {
+<<<<<<< HEAD
       "projectUniqueName": "C:\\Users\\student\\source\\repos\\BattleArena\\BattleArena\\BattleArena.csproj",
       "projectName": "BattleArena",
       "projectPath": "C:\\Users\\student\\source\\repos\\BattleArena\\BattleArena\\BattleArena.csproj",
       "packagesPath": "C:\\Users\\student\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\student\\source\\repos\\BattleArena\\BattleArena\\obj\\",
+=======
+      "projectUniqueName": "C:\\Users\\student\\source\\repos\\ConsoleApp5\\ConsoleApp5\\ConsoleApp5.csproj",
+      "projectName": "ConsoleApp5",
+      "projectPath": "C:\\Users\\student\\source\\repos\\ConsoleApp5\\ConsoleApp5\\ConsoleApp5.csproj",
+      "packagesPath": "C:\\Users\\student\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\student\\source\\repos\\ConsoleApp5\\ConsoleApp5\\obj\\",
+>>>>>>> b9d2159d7e7a1d93a30d2cee70cd35e19f84e1ea
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

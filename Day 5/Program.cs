@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿
 
 
@@ -26,3 +27,6 @@ m.castfireball();
     Console.WriteLine($"{hero1.name} - HP:{hero1.health}");
     Console.WriteLine($"{hero2.name} - HP:{hero2.health}");
 
+=======
+Day 5 propvivo work
+>>>>>>> b9d2159d7e7a1d93a30d2cee70cd35e19f84e1ea
