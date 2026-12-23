@@ -1,0 +1,19 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+# NuGet packages
+packages/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
