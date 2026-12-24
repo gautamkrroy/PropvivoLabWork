@@ -47,7 +47,7 @@ class Program
 
 
 
-        //generic structure and syntaxt class kai bare mai batao
+    
 
 
         //public class datastore<T> {
